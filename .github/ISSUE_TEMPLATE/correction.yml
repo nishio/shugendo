@@ -1,0 +1,21 @@
+name: 間違いの指摘 / Report an error
+description: 記事の間違いを知らせる / Tell us about an error in an article
+title: "[指摘] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: ページの URL / Page URL
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: どこが、どう違うか / What is wrong
+      description: この内容は公開されます / This will be public
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 根拠になる資料（あれば） / Source, if you have one

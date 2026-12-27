@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nishio.github.io/shugendo/sitemap.xml
