@@ -8,4 +8,8 @@
 
 Short articles on Shugendō, a Japanese religious tradition of training in the mountains, in Japanese and English. They were written by an AI (Claude) from historical sources, papers, and the official pages of temples and museums, and checked against them. No specialist has reviewed them. Error reports and questions are welcome via the links at the end of each article or [issues](https://github.com/nishio/shugendo/issues/new/choose).
 
-Quoted material belongs to its sources.
+## License
+
+このサイトの文章は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。出典を示せば自由に使えます。引用した部分の権利はそれぞれの原典にあります。
+
+The text of this site is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use it freely if you give credit. Quoted material belongs to its sources.
